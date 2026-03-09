@@ -1,0 +1,5 @@
+{
+  "name": "SolarGuard - Solar Panel Control & Monitoring",
+  "description": "A comprehensive solar panel management application for households and small businesses in Indonesia.",
+  "requestFramePermissions": ["geolocation"]
+}
